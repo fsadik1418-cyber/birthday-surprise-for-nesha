@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #141414;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.page-frame {
+  width: 100%;
+  max-width: 1024px;
+}
+
+.image-stage {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+
+.image-stage img {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.hotspot {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  border-radius: 999px;
+  text-decoration: none;
+  /* পজিশন ঠিক হলে নিচের ২ লাইন মুছে দিও */
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px dashed rgba(255, 255, 255, 0.45);
+}
+
+.hotspot:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
